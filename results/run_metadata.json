@@ -1,0 +1,49 @@
+{
+  "config": {
+    "seed": 1234,
+    "grid_size": 512,
+    "wavelength_m": 5.32e-07,
+    "pixel_pitch_m": 8e-06,
+    "propagation_distance_m": 0.5,
+    "gs_iterations": 100,
+    "poisson_peak_counts": [
+      64,
+      128,
+      256,
+      512,
+      1024,
+      4096
+    ],
+    "ablation_poisson_peak_count": 256,
+    "phase_quantization_levels": 256,
+    "sensor_intensity_quantization_levels": 256,
+    "axial_mismatch_scale": 1.05,
+    "combined_peak_count": 256,
+    "use_spectral_guard": true,
+    "pad_factor": 2,
+    "gif_num_frames": 25,
+    "gif_distance_min_m": 0.45,
+    "gif_distance_max_m": 0.55
+  },
+  "effective_settings": {
+    "crop_output": true,
+    "poisson_reference_peak": "clean_reconstruction_peak",
+    "source_constraint": "unit_amplitude_phase_only",
+    "image_constraint": "target_amplitude"
+  },
+  "python_version": "3.13.5",
+  "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0",
+    "pandas": "2.2.3",
+    "imageio": "2.37.0",
+    "Pillow": "11.0.0",
+    "PyYAML": "6.0.2",
+    "pytest": "8.3.4"
+  },
+  "runtime_seconds": 29.256975541997235,
+  "run_timestamp_epoch": 1773137747.5592902
+}

@@ -1,0 +1,23 @@
+seed: 1234
+grid_size: 512
+wavelength_m: 5.32e-7
+pixel_pitch_m: 8.0e-6
+propagation_distance_m: 0.50
+gs_iterations: 100
+poisson_peak_counts:
+  - 64
+  - 128
+  - 256
+  - 512
+  - 1024
+  - 4096
+ablation_poisson_peak_count: 256
+phase_quantization_levels: 256
+sensor_intensity_quantization_levels: 256
+axial_mismatch_scale: 1.05
+combined_peak_count: 256
+use_spectral_guard: true
+pad_factor: 2
+gif_num_frames: 25
+gif_distance_min_m: 0.45
+gif_distance_max_m: 0.55
